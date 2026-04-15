@@ -1,6 +1,8 @@
 # Byte-compiled / optimized / DLL files
+.DS_Store
 __pycache__/
-*.py[codz]
+*.py[cod]
+*.class
 *$py.class
 
 # C extensions
@@ -205,3 +207,19 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+
+prediction/
+results/
+checkpoint/
+data/
+
+*.pyc
+*.sh
+.*
+*.png
+*.csv
+*.pkl
+.ipynb_checkpoints/
+
